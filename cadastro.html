@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro - Memoir</title>
-
+    <link rel="icon" href="img/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,77 +12,49 @@
 <main class="signup-container">
 
     <header>
-    <div class="logo-area">
-        <img src="img/logo.jpg" alt="Logo Memoir" class="logo">
-        <h1>Memoir</h1>
-    </div>
-
-    <h2 class="signup-title">
-        Crie sua Conta
-    </h2>
-
-</header>
+        <div class="logo-area">
+            <img src="img/logo.jpg" alt="Logo Memoir" class="logo">
+            <h1>Memoir</h1>
+        </div>
+        <h2 class="signup-title">Crie sua Conta</h2>
+    </header>
 
     <form class="signup-form">
 
-        <label for="nome">Nome:</label>
-        <input type="text" id="nome" name="nome" required>
-
-        <label for="email-cadastro">Email:</label>
-        <input type="email" id="email-cadastro" name="email" required>
-
-        <label for="senha-cadastro">Senha:</label>
+        <input type="text" id="nome" name="nome" placeholder="Nome:" required>
+        <input type="email" id="email-cadastro" name="email" placeholder="Email:" required>
 
         <div class="input-wrapper">
-            <input type="password" id="senha-cadastro" name="senha" required>
-
-            <span class="toggle-password">
-                👁️
-            </span>
+            <input type="password" id="senha-cadastro" name="senha" placeholder="Senha:" required>
+            <img src="https://cdn-icons-png.flaticon.com/512/159/159604.png" alt="Mostrar Senha" class="toggle-password">
         </div>
-
-        <label for="confirmar-senha">
-            Confirmar Senha:
-        </label>
 
         <div class="input-wrapper">
-
-            <input type="password" id="confirmar-senha" name="confirmar-senha" required>
-
-            <span class="toggle-password">
-                👁️
-            </span>
-
+            <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Confirmar Senha:" required>
+            <img src="https://cdn-icons-png.flaticon.com/512/159/159604.png" alt="Mostrar Senha" class="toggle-password">
         </div>
 
-        <a href="home.html" class="btn-primary">
-            Cadastrar
-        </a>
+        <a href="home.html" class="btn-primary">Cadastrar</a>
 
     </form>
 
     <div class="social-signup">
-
         <p>OU</p>
 
         <button class="btn-social google">
+            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Google" class="social-icon">
             Cadastrar com Google
         </button>
 
         <button class="btn-social apple">
+            <img src="https://cdn-icons-png.flaticon.com/512/0/747.png" alt="Apple" class="social-icon">
             Cadastrar com Apple
         </button>
-
     </div>
 
     <div class="terms-area">
-
         <input type="checkbox" id="termos" required>
-
-        <label for="termos">
-            Li e aceito os Termos de Uso e as Políticas de Privacidade
-        </label>
-
+        <label for="termos">Li e aceito os Termos de Uso e as Políticas de Privacidade</label>
     </div>
 
 </main>

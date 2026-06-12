@@ -1,21 +1,20 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     background: #cfd9e8;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-a{
+a {
     text-decoration: none;
     color: inherit;
 }
 
-/* CONTAINERS */
-
+/* CONTAINERS GERAIS */
 .login-container,
 .signup-container,
 .home-container,
@@ -23,7 +22,7 @@ a{
 .edit-profile-container,
 .community-container,
 .feedback-container,
-.write-feedback-container{
+.write-feedback-container {
     width: 320px;
     height: 640px;
     margin: 20px auto;
@@ -35,64 +34,49 @@ a{
 .edit-profile-container,
 .community-container,
 .feedback-container,
-.write-feedback-container{
+.write-feedback-container {
     background: #f5f5f5;
     position: relative;
     overflow-x: hidden;
 }
 
-/* LOGIN E CADASTRO */
-/* LOGIN E CADASTRO */
+/* =========================================
+   TELAS DE LOGIN E CADASTRO
+========================================= */
 
-.login-container{
-    width: 320px;
-    height: 640px;
-
-    margin: 20px auto;
+.login-container,
+.signup-container {
     padding: 35px 22px;
-
     background: linear-gradient(to bottom, #1F487E, #789BC8);
-
     color: white;
 }
 
-.signup-container{
-    width: 320px;
-    height: 640px;
-
-    margin: 20px auto;
+.signup-container {
     padding: 28px 22px;
-
-    background: linear-gradient(to bottom, #1F487E, #789BC8);
-
-    color: white;
 }
 
-/* LOGO */
-
-.logo-area{
+.logo-area {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
-
     margin-top: 25px;
     margin-bottom: 30px;
 }
 
-.logo{
+.logo {
     width: 42px;
     height: 42px;
     object-fit: cover;
 }
 
-.logo-area h1{
+.logo-area h1 {
     font-size: 34px;
     margin: 0;
     font-weight: bold;
 }
 
-.signup-title{
+.signup-title {
     text-align: center;
     font-size: 15px;
     margin-top: 10px;
@@ -100,149 +84,100 @@ a{
     font-weight: bold;
 }
 
-/* FORMULÁRIOS */
-
+/* FORMULÁRIOS E INPUTS */
 .login-form,
-.signup-form{
+.signup-form {
     display: flex;
     flex-direction: column;
 }
 
-.login-form label,
-.signup-form label{
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 4px;
+.login-form > input,
+.signup-form > input,
+.input-wrapper {
+    margin-bottom: 12px;
 }
 
 .login-form input,
-.signup-form input{
+.signup-form input {
     width: 100%;
-    height: 20px;
-
+    height: 38px;
     border: none;
-    border-radius: 6px;
-
+    border-radius: 8px;
     background: #BBD0ED;
-
-    padding: 0 10px;
-
-    margin-bottom: 10px;
-
+    padding: 0 15px;
     outline: none;
-}
-
-/* SENHA */
-
-.input-wrapper{
-    position: relative;
-}
-
-.toggle-password{
-    position: absolute;
-
-    right: 10px;
-    top: 2px;
-
     color: #1F487E;
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: bold;
+}
 
+.login-form input::placeholder,
+.signup-form input::placeholder {
+    color: #1F487E;
+    font-weight: bold;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.input-wrapper input {
+    margin-bottom: 0;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    opacity: 0.6;
     cursor: pointer;
 }
 
 /* LINKS */
-
 .forgot-password,
-.signup-link{
-    font-size: 8px;
+.signup-link {
+    font-size: 10px;
     color: white;
+    text-decoration: underline;
 }
 
-.forgot-password{
+.forgot-password {
     text-align: right;
-    margin-top: -6px;
-    margin-bottom: 10px;
+    margin-bottom: 24px;
 }
 
-.signup-link{
-    text-align: center;
-    margin-top: 8px;
-}
-
-/* BOTÕES */
-
-.btn-primary{
-    width: 135px;
-    height: 22px;
-
-    margin: 0 auto;
-
-    background: #396399;
-    color: white;
-
-    border-radius: 5px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 11px;
-    font-weight: bold;
-}
-
-.social-login,
-.social-signup{
+.signup-link {
     text-align: center;
     margin-top: 14px;
 }
 
-.social-login p,
-.social-signup p{
-    font-size: 12px;
-    margin-bottom: 10px;
-}
-
-.btn-social{
-    width: 155px;
-    height: 22px;
-
-    margin: 0 auto 10px auto;
-
-    background: #BBD0ED;
-    color: #1F487E;
-
-    border: none;
-    border-radius: 12px;
-
-    font-size: 10px;
-    font-weight: bold;
-
+/* TERMOS */
+.terms-area {
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 8px;
+    margin-top: 35px;
+    font-size: 9px;
+    font-weight: bold;
+    color: white;
+}
 
+.terms-area input[type="checkbox"] {
+    width: 12px;
+    height: 12px;
     cursor: pointer;
 }
 
-/* TERMOS */
-
-.terms-area{
-    display: flex;
-    align-items: center;
-    gap: 5px;
-
-    margin-top: 20px;
-
-    font-size: 7px;
+.terms-area label {
+    cursor: pointer;
 }
 
-.terms-area input{
-    width: 10px;
-    height: 10px;
-}
-
-/* BOTÕES */
-
+/* BOTÕES GERAIS */
 .btn-primary,
 .btn-social,
 .send-btn,
@@ -253,316 +188,315 @@ a{
 .next-btn,
 .logout-account-btn,
 .edit-profile-btn,
-.logout-btn{
+.logout-btn {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
-    padding: 11px;
     border: none;
     border-radius: 8px;
     font-weight: bold;
     cursor: pointer;
 }
 
-.btn-primary,
-.send-btn,
-.write-feedback-btn,
-.send-feedback-btn,
-.previous-btn,
-.next-btn{
+.btn-primary {
+    width: 150px;
+    height: 32px;
+    margin: 0 auto;
     background: #396399;
     color: white;
+    font-size: 14px;
 }
 
-.btn-social{
+.send-btn {
+    height: 40px;
+    background: #396399;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.btn-social {
+    width: 190px;
+    height: 34px;
+    margin: 0 auto 12px auto;
     background: #BBD0ED;
     color: #1F487E;
-    margin-top: 10px;
+    border-radius: 15px;
+    font-size: 13px;
+    gap: 10px;
 }
 
-.save-btn{
-    background: #547CB1;
-    color: white;
+.social-login,
+.social-signup {
+    text-align: center;
+    margin-top: 25px;
 }
 
-.logout-account-btn{
-    background: #ff4d4d;
-    color: white;
+.social-login p,
+.social-signup p {
+    font-size: 14px;
+    margin-bottom: 15px;
 }
 
-/* HOME */
-
-.home-container{
-    width: 320px;
-    height: 640px;
-
-    margin: 20px auto;
-
-    background: #f5f5f5;
-
-    overflow-y: auto;
+.social-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
 }
 
-/* TOPO */
+/* =========================================
+   TELA INICIAL (HOME)
+========================================= */
 
-.top-banner{
+/* TOPO NAVBAR */
+.top-banner {
     height: 34px;
     background: #1F487E;
 }
 
-.navbar{
+.nav-logo {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%; 
+    object-fit: cover; 
+}
+
+.navbar {
     height: 42px;
-
     background: #2A5389;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 0 14px;
-
     color: white;
 }
 
-.navbar h1{
-    font-size: 20px;
-    font-weight: bold;
-}
-
-.menu-icon,
-.notification{
-    font-size: 20px;
-    cursor: pointer;
-}
-
-/* CONTEÚDO */
-
-.main-content{
-    padding: 18px;
-}
-
-.title{
-    text-align: center;
-
-    color: #1F487E;
-
-    font-size: 20px;
-    font-weight: bold;
-
-    line-height: 30px;
-
-    margin-bottom: 22px;
-}
-
-/* SELECTS */
-
-.options-row{
+.logo-area-nav {
     display: flex;
     align-items: center;
     gap: 8px;
-
-    margin-bottom: 12px;
 }
 
-.select-box{
-    height: 26px;
-
-    border: none;
-    border-radius: 8px;
-
-    background: #BBD0ED;
-
-    color: #1F487E;
-
-    padding: 0 10px;
-
-    font-size: 10px;
-}
-
-.calendar{
-    font-size: 18px;
-    color: #396399;
-}
-
-/* CAIXA */
-
-.message-box{
-    background: #BBD0ED;
-
-    border-radius: 12px;
-
-    padding: 12px;
-
-    margin-bottom: 14px;
-}
-
-.message-box h3{
-    color: #1F487E;
-
-    font-size: 11px;
-
-    margin-bottom: 8px;
-}
-
-.message-box textarea{
-    width: 100%;
-    height: 180px;
-
-    border: none;
-    outline: none;
-    resize: none;
-
-    background: transparent;
-
-    color: #1F487E;
-
-    font-size: 12px;
-}
-
-.upload-area{
-    border-top: 1px solid #789BC8;
-
-    margin-top: 10px;
-    padding-top: 8px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    font-size: 11px;
-    color: #1F487E;
-}
-
-/* EMAIL */
-
-.email-label{
-    display: block;
-
-    margin-bottom: 8px;
-
-    color: #1F487E;
-
-    font-size: 13px;
+.logo-area-nav h1 {
+    font-size: 20px;
     font-weight: bold;
-}
-
-.email-input{
-    width: 100%;
-    height: 34px;
-
-    border: none;
-    border-radius: 8px;
-
-    background: #BBD0ED;
-
-    padding: 0 10px;
-
-    margin-bottom: 14px;
-
-    outline: none;
-}
-
-/* BOTÃO */
-
-.send-btn{
-    width: 100%;
-    height: 40px;
-
-    background: #396399;
-
-    border: none;
-    border-radius: 8px;
-
     color: white;
-
-    font-size: 16px;
-    font-weight: bold;
-
-    margin-bottom: 20px;
-
-    cursor: pointer;
+    margin: 0;
 }
 
-/* PLANOS */
+.menu-icon,
+.notification {
+    font-size: 20px;
+    cursor: pointer;
+    color: white;
+}
 
-.plans-title{
+.main-content {
+    padding: 18px;
+}
+
+/* CONTEÚDO E TÍTULOS */
+.title, .plans-title {
     text-align: center;
-
-    color: #396399;
-
+    color: #547CB1;
     font-size: 18px;
     font-weight: bold;
+    line-height: 24px;
+    margin-bottom: 22px;
+}
 
+.title strong, .plans-title strong {
+    color: #1F487E;
+    font-weight: 900;
+}
+
+.plans-title {
+    margin-top: 25px;
     margin-bottom: 18px;
 }
 
-.plans-container{
+/* SELECTS DA ROW */
+.options-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.select-box {
+    height: 32px;
+    border: none;
+    border-radius: 8px;
+    background: #BBD0ED;
+    color: #1F487E;
+    padding: 0 10px;
+    font-size: 11px;
+    font-weight: bold;
+    outline: none;
+}
+
+.select-short {
+    flex: 0.35;
+}
+
+.select-long {
+    flex: 0.65;
+}
+
+.calendar {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CAIXA DE MENSAGEM */
+.message-box {
+    background: #BBD0ED;
+    border-radius: 8px;
+    padding: 0 14px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message-header {
+    border-bottom: 1px solid #789BC8;
+    padding: 12px 0 8px 0;
+    margin-bottom: 8px;
+}
+
+.message-header h3 {
+    color: #1F487E;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.message-box textarea {
+    width: 100%;
+    height: 140px;
+    border: none;
+    outline: none;
+    resize: none;
+    background: transparent;
+    color: #1F487E;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif; /* FONTE CORRIGIDA */
+}
+
+.message-box textarea::placeholder {
+    color: #1F487E;
+}
+
+.upload-area {
+    border-top: 1px solid #789BC8;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: #1F487E;
+}
+
+/* EMAIL DESTINO */
+.email-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #1F487E;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.email-input {
+    width: 100%;
+    height: 32px;
+    border: none;
+    border-radius: 8px;
+    background: #BBD0ED;
+    padding: 0 10px;
+    margin-bottom: 15px;
+    outline: none;
+    color: #1F487E;
+    font-weight: bold;
+}
+
+/* PLANOS */
+.plans-container {
     display: flex;
     gap: 10px;
+    margin-bottom: 30px;
 }
 
-.plan-card{
-    width: 50%;
-
-    background: #396399;
-
+.plan-card {
+    background: #1F487E; /* AZUL ESCURO CORRIGIDO */
+    color: white;
+    padding: 20px 10px 15px 10px;
     border-radius: 12px;
-
-    padding: 14px;
-
-    color: white;
-
+    width: 50%;
     position: relative;
+    text-align: center;
 }
 
-.plan-card h3{
+.plan-card h3 {
     font-size: 13px;
-    margin-bottom: 10px;
-}
-
-.plan-card h4{
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-.plan-card ul{
-    padding-left: 14px;
-
-    font-size: 10px;
-
-    line-height: 18px;
-}
-
-.plan-card.premium{
-    border: 2px solid #789BC8;
-}
-
-/* RECOMENDADO */
-
-.recommended{
-    position: absolute;
-
-    top: -9px;
-    left: 50%;
-
-    transform: translateX(-50%);
-
-    background: #789BC8;
-
-    color: white;
-
-    font-size: 8px;
+    margin-bottom: 8px;
     font-weight: bold;
-
-    padding: 4px 8px;
-
-    border-radius: 10px;
 }
 
-/* MENU HAMBURGUER */
+.plan-card h4 {
+    margin-bottom: 12px;
+    font-size: 11px;
+    font-weight: normal;
+}
 
-.sidebar-menu{
+.plan-features {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.plan-features li {
+    font-size: 9px;
+    line-height: 14px;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.plan-features .check {
+    color: #00FF66;
+}
+
+/* CARD PREMIUM (RECOMENDADO) */
+.plan-card.premium {
+    border: 2px solid #547CB1;
+    padding-top: 20px;
+}
+
+.recommended {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 80px;
+    height: 18px;
+    background: #547CB1;
+    color: white;
+    border-radius: 12px;
+    font-size: 9px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =========================================
+   MENU HAMBURGUER (SIDEBAR)
+========================================= */
+.sidebar-menu {
     position: absolute;
     top: 0;
     left: -250px;
@@ -574,11 +508,11 @@ a{
     z-index: 1000;
 }
 
-.sidebar-menu.active{
+.sidebar-menu.active {
     left: 0;
 }
 
-.close-menu{
+.close-menu {
     background: none;
     border: none;
     color: white;
@@ -587,18 +521,18 @@ a{
     cursor: pointer;
 }
 
-.menu-links{
+.menu-links {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-.menu-item{
+.menu-item {
     color: white;
     font-weight: bold;
 }
 
-.logout-btn{
+.logout-btn {
     position: absolute;
     bottom: 20px;
     left: 20px;
@@ -610,223 +544,489 @@ a{
     text-align: center;
 }
 
-/* PERFIL */
+/* =========================================
+   PERFIL
+========================================= */
 
-.profile-card,
-.edit-profile-card{
-    background: #547CB1;
-    margin: 16px;
-    border-radius: 10px;
-    padding: 14px;
-    color: white;
-}
-
-.profile-image{
-    width: 95px;
-    height: 95px;
-    border-radius: 50%;
-    background: #d8dce5;
-    margin: 12px auto;
+/* Notificação com pontinho vermelho */
+.notification {
     position: relative;
 }
 
-.edit-icon{
+.notification-dot {
     position: absolute;
-    right: 6px;
-    bottom: 6px;
-
-    width: 24px;
-    height: 24px;
-
+    top: 0px;
+    right: 0px;
+    width: 8px;
+    height: 8px;
+    background-color: #ff4d4d;
     border-radius: 50%;
+    border: 1px solid #2A5389; /* Borda da cor do menu para dar destaque */
+}
 
-    background: #396399;
+.profile-card {
+    background: #396399; /* Azul escuro do Figma */
+    margin: 16px;
+    border-radius: 12px;
+    padding: 20px 16px;
     color: white;
+    position: relative;
+}
 
+.edit-info-link {
+    display: inline-flex;
+    align-items: center;
+    color: white;
+    font-size: 10px;
+    font-weight: normal;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #B5B8C0; /* Cor de fundo cinza */
+    margin: 0 auto 15px auto;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+}
 
-    font-size: 12px;
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5; /* Deixa o ícone suave como no Figma */
+}
+
+.profile-name {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
     font-weight: bold;
 }
 
-.profile-name{
-    text-align: center;
-    font-size: 20px;
+.profile-section {
     margin-bottom: 18px;
 }
 
-.profile-section{
-    margin-bottom: 14px;
+.section-label {
+    display: block;
+    font-size: 10px;
+    margin-bottom: 6px;
+    color: white;
 }
 
-.profile-box{
+.profile-box {
     background: #BBD0ED;
     color: #1F487E;
     padding: 12px;
-    border-radius: 10px;
-    font-size: 12px;
-    margin-top: 5px;
-}
-
-.history-box{
-    min-height: 135px;
-    line-height: 22px;
-}
-
-.edit-profile-form textarea{
-    height: 120px;
-}
-
-/* COMUNIDADE */
-
-.message-day-box{
-    color: #1F487E;
-    font-size: 13px;
-    line-height: 20px;
-}
-
-.message-author{
-    display: block;
-    margin-top: 18px;
-    color: #547CB1;
-    font-size: 12px;
-}
-
-.community-footer{
-    display: flex;
-    justify-content: space-between;
-    margin-top: 28px;
-    color: #789BC8;
+    border-radius: 8px;
     font-size: 11px;
-}
-
-.community-buttons{
-    display: flex;
-    justify-content: space-between;
-    margin-top: 16px;
-}
-
-.previous-btn,
-.next-btn{
-    width: 48%;
-}
-
-/* FEEDBACKS */
-
-.feedback-list{
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 20px;
-}
-
-.feedback-card{
-    background: #BBD0ED;
-    border-radius: 10px;
-    padding: 14px;
-    color: #1F487E;
-    line-height: 19px;
-    font-size: 12px;
-}
-
-.feedback-card span{
-    display: block;
-    margin-top: 16px;
+    line-height: 1.6;
     font-weight: bold;
 }
 
-.feedback-textarea{
-    height: 330px;
+.history-box p {
+    margin-bottom: 6px;
 }
 
-.plans-title{
-    margin-top: 10px;
+.history-box p:last-child {
+    margin-bottom: 0;
 }
 
-.plans-container{
-    display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
-}
-
-.plan-card{
-    background: #547CB1;
-    color: white;
-    padding: 14px;
-    border-radius: 12px;
-    width: 50%;
-    position: relative;
-}
-
-.plan-card h3{
-    font-size: 14px;
-    margin-bottom: 8px;
-}
-
-.plan-card h4{
-    margin-bottom: 10px;
-    font-size: 13px;
-}
-
-.plan-card{
-    background: #547CB1;
-    color: white;
-    padding: 14px;
-    border-radius: 12px;
-    width: 50%;
-    position: relative;
-}
-
-.plan-card h3{
-    font-size: 14px;
-    margin-bottom: 8px;
-}
-
-.plan-card h4{
-    margin-bottom: 10px;
-    font-size: 13px;
-}
-
-.plan-card ul{
-    padding-left: 18px;
-    font-size: 11px;
-    line-height: 18px;
-}
-
-/* CARD PREMIUM */
-
-.plan-card.premium{
-    border: 2px solid #789BC8;
-    padding-top: 22px;
-}
-
-.plan-card.premium{
-    border: 2px solid #789BC8;
-    overflow: visible;
-}
-
-.recommended{
-    position: absolute;
-    top: -10px;
-    left: 50%;
-    transform: translateX(-50%);
-    
-    min-width: 90px;
-    height: 20px;
-
-    background: #789BC8;
-    color: white;
-
-    border-radius: 12px;
-
-    font-size: 9px;
-    font-weight: bold;
-
+.logout-account-btn {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 120px;
+    height: 26px;
+    margin: 25px auto 0 auto;
+    background: #FF4D4D; /* Vermelho */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
 
-    white-space: nowrap;
+/* =========================================
+   EDITAR PERFIL
+========================================= */
+
+.edit-profile-card {
+    background: #396399; /* Azul escuro */
+    margin: 16px;
+    border-radius: 12px;
+    padding: 20px 16px;
+    color: white;
+    position: relative;
+}
+
+.close-edit-btn {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.profile-image.editable {
+    position: relative;
+    margin-top: 15px;
+}
+
+.edit-icon {
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    width: 22px;
+    height: 22px;
+    background: #396399;
+    color: white;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.edit-profile-form {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Campos em linha (Nome, Email, Contato) */
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-row label {
+    font-size: 10px;
+    font-weight: normal;
+    width: 45px; /* Trava a largura para alinhar perfeitamente os inputs */
+    color: white;
+}
+
+.form-row input {
+    flex: 1; /* Ocupa o restante do espaço da linha */
+    height: 24px;
+    border: none;
+    border-radius: 12px;
+    background: #BBD0ED;
+    color: #1F487E;
+    padding: 0 10px;
+    font-size: 11px;
+    font-weight: bold;
+    outline: none;
+}
+
+/* Campo em coluna (Bio) */
+.form-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.form-column label {
+    font-size: 10px;
+    font-weight: normal;
+    color: white;
+}
+
+.form-column textarea {
+    width: 100%;
+    height: 120px;
+    border: none;
+    border-radius: 12px;
+    background: #BBD0ED;
+    color: #1F487E;
+    padding: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    outline: none;
+    resize: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Botão Verde */
+.save-changes-btn {
+    width: 140px;
+    height: 30px;
+    margin: 25px auto 0 auto;
+    background: #34C759; /* Verde padrão iOS igual ao design */
+    color: white;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* =========================================
+   COMUNIDADE
+========================================= */
+
+.community-container {
+    background: #ffffff; /* Fundo totalmente branco para esta tela */
+}
+
+.community-content {
+    padding: 25px 20px;
+    height: calc(100% - 76px);
+    display: flex;
+    flex-direction: column;
+}
+
+.community-title {
+    text-align: center;
+    color: #1F487E;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 22px;
+    margin-bottom: 25px;
+}
+
+.message-day-box {
+    flex-grow: 1; /* Faz a caixa empurrar o rodapé para baixo */
+}
+
+.message-day-box p {
+    font-family: "Times New Roman", Times, serif; /* Fonte serifada idêntica ao design */
+    color: #000000;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.message-author {
+    display: block;
+    color: #000000;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif; /* Retorna para a fonte padrão */
+}
+
+.highlight-name {
+    color: #396399; /* Azul de destaque nos nomes */
+    font-weight: bold;
+}
+
+.community-divider {
+    border: none;
+    border-top: 1px solid #789BC8;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.community-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    margin-bottom: 20px;
+}
+
+.message-actions {
+    display: flex;
+    gap: 12px;
+    color: #547CB1;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.message-date {
+    color: #000000;
+}
+
+.community-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.previous-btn,
+.next-btn {
+    flex: 1;
+    height: 32px;
+    background: #547CB1; /* Tom de azul ligeiramente mais claro */
+    color: white;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* =========================================
+   FEEDBACKS
+========================================= */
+
+.feedback-content {
+    padding: 15px 20px 25px 20px;
+    height: calc(100% - 76px);
+    display: flex;
+    flex-direction: column;
+}
+
+.feedback-title {
+    text-align: center;
+    color: #1F487E;
+    font-size: 16px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+/* Caixa azul escura que abriga os cards e possui rolagem */
+.feedback-list-wrapper {
+    background: #396399; /* Azul escuro do Figma */
+    border-radius: 12px;
+    padding: 15px 10px 15px 15px; /* Menos padding na direita para a scrollbar */
+    flex-grow: 1; /* Ocupa o espaço restante da tela */
+    margin-bottom: 15px;
+    overflow: hidden; /* Mantém a borda arredondada limpa */
+}
+
+.feedback-list {
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-right: 5px; /* Espaço entre o card e a scrollbar */
+}
+
+/* Scrollbar customizada imitando o design do Figma */
+.feedback-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+.feedback-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.feedback-list::-webkit-scrollbar-thumb {
+    background: #1F487E; /* Azul mais escuro para o polegar */
+    border-radius: 10px;
+}
+
+.feedback-card {
+    background: #BBD0ED;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.feedback-card p {
+    font-family: "Times New Roman", Times, serif;
+    color: #000000;
+    font-size: 11px;
+    line-height: 1.4;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.feedback-author {
+    display: block;
+    font-family: "Times New Roman", Times, serif;
+    color: #000000;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.write-feedback-btn {
+    width: 100%;
+    height: 34px;
+    background: #547CB1; /* Azul intermediário igual ao botão 'Anterior/Próximo' */
+    color: white;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   ESCREVER FEEDBACK
+========================================= */
+
+.write-feedback-container {
+    background: #ffffff; /* Fundo branco limpo */
+}
+
+.write-feedback-content {
+    padding: 25px 20px;
+    height: calc(100% - 76px); /* Altura total menos o cabeçalho */
+    display: flex;
+    flex-direction: column;
+}
+
+.write-feedback-title {
+    text-align: center;
+    color: #1F487E;
+    font-size: 16px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Faz o formulário ocupar o resto da tela */
+    gap: 20px;
+}
+
+.feedback-textarea {
+    flex-grow: 1; /* Estica a caixa de texto verticalmente */
+    width: 100%;
+    background: #BBD0ED;
+    border: none;
+    border-radius: 12px;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #1F487E;
+    outline: none;
+    resize: none;
+}
+
+/* Fonte serifada específica para o placeholder, igual ao Figma */
+.feedback-textarea::placeholder {
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.send-feedback-btn {
+    width: 100%;
+    height: 36px;
+    background: #547CB1;
+    color: white;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    flex-shrink: 0;
+    margin-bottom: 15px;
 }

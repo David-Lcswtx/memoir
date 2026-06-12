@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - Memoir</title>
-
+    <link rel="icon" href="img/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,39 +17,28 @@
     </header>
 
     <form class="login-form">
+        <input type="email" id="email-login" name="email" placeholder="Email:" required>
+        <input type="password" id="senha-login" name="senha" placeholder="Senha:" required>
 
-        <label for="email-login">Email:</label>
-        <input type="email" id="email-login" name="email" required>
+        <a href="#" class="forgot-password">esqueceu sua senha</a>
 
-        <label for="senha-login">Senha:</label>
-        <input type="password" id="senha-login" name="senha" required>
+        <a href="home.html" class="btn-primary">Entrar</a>
 
-        <a href="#" class="forgot-password">
-            Esqueceu sua senha
-        </a>
-
-        <a href="home.html" class="btn-primary">
-            Entrar
-        </a>
-
-        <a href="cadastro.html" class="signup-link">
-            Ainda não tenho uma conta
-        </a>
-
+        <a href="cadastro.html" class="signup-link">ainda não tenho uma conta</a>
     </form>
 
     <div class="social-login">
-
         <p>OU</p>
 
         <button class="btn-social google">
+            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Google" class="social-icon">
             Entrar com Google
         </button>
 
         <button class="btn-social apple">
+            <img src="https://cdn-icons-png.flaticon.com/512/0/747.png" alt="Apple" class="social-icon">
             Entrar com Apple
         </button>
-
     </div>
 
 </main>

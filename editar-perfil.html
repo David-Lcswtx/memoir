@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Editar Perfil - Memoir</title>
-
+    <link rel="icon" href="img/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,80 +14,60 @@
     <div class="top-banner"></div>
 
     <header class="navbar">
-
         <span class="menu-icon" id="openMenu">☰</span>
-
-        <h1>Memoir</h1>
-
-        <span class="notification">🔔</span>
-
+        <div class="logo-area-nav">
+            <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
+            <h1>Memoir</h1>
+        </div>
+        <span class="notification">
+            🔔
+            <span class="notification-dot"></span>
+        </span>
     </header>
 
     <aside class="sidebar-menu" id="sidebarMenu">
-
-    <button class="close-menu" id="closeMenu">
-        ✕
-    </button>
-
-    <nav class="menu-links">
-
-        <a href="home.html" class="menu-item">
-            🏠 Início
-        </a>
-
-        <a href="perfil.html" class="menu-item">
-            👤 Meu Perfil
-        </a>
-
-        <a href="comunidade.html" class="menu-item">
-            👥 Comunidade
-        </a>
-
-        <a href="feedbacks.html" class="menu-item">
-            💬 Feedbacks
-        </a>
-
-    </nav>
-
-    <a href="login.html" class="logout-btn">
-        ⎋ Sair
-    </a>
-
-</aside>
+        <button class="close-menu" id="closeMenu">✕</button>
+        <nav class="menu-links">
+            <a href="home.html" class="menu-item">🏠 Início</a>
+            <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
+            <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
+            <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
+        </nav>
+        <a href="login.html" class="logout-btn">⎋ Sair</a>
+    </aside>
 
     <section class="edit-profile-card">
 
-        <a href="perfil.html" class="close-edit-btn">
-            ✕
-        </a>
+        <a href="perfil.html" class="close-edit-btn">✕</a>
 
         <div class="profile-image editable">
-
+            <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Avatar">
             <div class="edit-icon">✎</div>
-
         </div>
 
         <form class="edit-profile-form">
 
-            <label for="nome-editar">Nome:</label>
+            <div class="form-row">
+                <label for="nome-editar">Nome:</label>
+                <input type="text" id="nome-editar" value="David Lucas">
+            </div>
 
-            <input type="text" id="nome-editar" value="David Lucas">
+            <div class="form-row">
+                <label for="email-editar">Email:</label>
+                <input type="email" id="email-editar" value="teste@gmail.com">
+            </div>
 
-            <label for="email-editar">Email:</label>
+            <div class="form-row">
+                <label for="contato">Contato:</label>
+                <input type="text" id="contato" value="(88) 99999-9999">
+            </div>
 
-            <input type="email" id="email-editar" value="teste@gmail.com">
+            <div class="form-column">
+                <label for="bio">Bio:</label>
+                <textarea id="bio">Estudante de Ciências da Computação</textarea>
+            </div>
 
-            <label for="contato">Contato:</label>
-
-            <input type="text" id="contato" value="(88) 99999-9999">
-
-            <label for="bio">Bio:</label>
-
-            <textarea id="bio">
-Estudante de Ciências da Computação
-            </textarea>
-
-            <a href="perfil.html" class="save-btn">
+            <a href="perfil.html" class="save-changes-btn">
                 Salvar Alterações
             </a>
 

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Perfil - Memoir</title>
-
+    <link rel="icon" href="img/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,68 +14,54 @@
     <div class="top-banner"></div>
 
     <header class="navbar">
-
         <span class="menu-icon" id="openMenu">☰</span>
-
-        <h1>Memoir</h1>
-
-        <span class="notification">🔔</span>
-
+        <div class="logo-area-nav">
+            <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
+            <h1>Memoir</h1>
+        </div>
+        <span class="notification">
+            🔔
+            <span class="notification-dot"></span>
+        </span>
     </header>
 
     <aside class="sidebar-menu" id="sidebarMenu">
-
-    <button class="close-menu" id="closeMenu">
-        ✕
-    </button>
-
-    <nav class="menu-links">
-
-        <a href="home.html" class="menu-item">
-            🏠 Início
-        </a>
-
-        <a href="perfil.html" class="menu-item">
-            👤 Meu Perfil
-        </a>
-
-        <a href="comunidade.html" class="menu-item">
-            👥 Comunidade
-        </a>
-
-        <a href="feedbacks.html" class="menu-item">
-            💬 Feedbacks
-        </a>
-
-    </nav>
-
-    <a href="login.html" class="logout-btn">
-        ⎋ Sair
-    </a>
-
-</aside>
+        <button class="close-menu" id="closeMenu">✕</button>
+        <nav class="menu-links">
+            <a href="home.html" class="menu-item">🏠 Início</a>
+            <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
+            <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
+            <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
+        </nav>
+        <a href="login.html" class="logout-btn">⎋ Sair</a>
+    </aside>
 
     <section class="profile-card">
 
-        <a href="editar-perfil.html" class="edit-profile-btn">
+        <a href="editar-perfil.html" class="edit-info-link">
             ✎ Editar Informações
         </a>
 
         <div class="profile-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Avatar">
         </div>
 
-        <h2 class="profile-name">
-            David Lucas
-        </h2>
+        <h2 class="profile-name">David Lucas</h2>
 
         <div class="profile-section">
-
-            <label>Bio:</label>
-
+            <label class="section-label">Bio:</label>
             <div class="profile-box">
                 Estudante de Ciências da Computação
             </div>
+        </div>
 
+        <div class="profile-section">
+            <label class="section-label">Histórico de Mensagens:</label>
+            <div class="profile-box history-box">
+                <p>Mensagem para 28/09/2030</p>
+                <p>Mensagem para 14/11/2027</p>
+                <p>Mensagem aberta em 30/05/2026</p>
+            </div>
         </div>
 
         <a href="login.html" class="logout-account-btn">
