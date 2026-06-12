@@ -1,18 +1,18 @@
-# Memoir ⏳ - Máquina do Tempo Digital
+# Memoir - Máquina do Tempo Digital
 
 > Um diário visual atemporal para documentar sonhos, registrar a evolução pessoal e enviar mensagens para o futuro.
 
-## 📖 Sobre o Projeto
+## Sobre o Projeto
 O **Memoir** é um sistema projetado para solucionar a fragilidade da memória ao longo do tempo. Ele funciona como uma "Máquina do Tempo" digital, permitindo que os usuários criem cartas, e-mails e registros visuais com entrega programada para meses ou anos à frente. O foco principal é o registro visual e textual de metas, transições de vida e memórias afetivas.
 
-### 🎯 Público-Alvo
+### Público-Alvo
 * **Estudantes e Planejadores de Carreira:** Jovens adultos (18-30 anos) que desejam registrar metas para conferir resultados futuramente.
 * **Entusiastas de Memórias:** Pessoas que valorizam o registro de momentos especiais para familiares ou para o seu "eu do futuro".
 * **Indivíduos em Transição:** Pessoas passando por grandes mudanças (ex: mudança de cidade/país) que buscam documentar os sentimentos do presente.
 
 ---
 
-## ✨ Funcionalidades Principais
+## Funcionalidades Principais
 * **Cápsula do Tempo:** Agendamento preciso de mensagens para o futuro usando seletor temporal.
 * **Anexo de Mídia:** Upload de fotos para acompanhar o registro escrito.
 * **Visibilidade Flexível:** Configuração de mensagens como "Privadas" (pessoais) ou "Públicas" (compartilhadas na comunidade).
@@ -21,7 +21,7 @@ O **Memoir** é um sistema projetado para solucionar a fragilidade da memória a
 
 ---
 
-## 🎨 UX e Design Visual
+## UX e Design Visual
 O design foi concebido com foco em uma **UX Emocional**, priorizando a introspecção e a facilidade de leitura.
 
 * **Paleta de Cores:** Tons profundos e pastéis de azul (`#1F487E`, `#396399`, `#BBD0ED`), transmitindo calma, confiança e foco.
@@ -31,7 +31,7 @@ O design foi concebido com foco em uma **UX Emocional**, priorizando a introspec
 
 ---
 
-## 📱 Estrutura de Telas (Front-end)
+## Estrutura de Telas (Front-end)
 O protótipo atual foi construído em relação ao design original, contendo 8 interfaces principais responsivas:
 
 1.  `login.html`: Entrada do usuário com suporte planejado a Login Social.
@@ -45,6 +45,6 @@ O protótipo atual foi construído em relação ao design original, contendo 8 i
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 * **HTML5:** Semântica estrutural limpa.
 * **CSS3:** Estilização global e específica, utilizando Flexbox, variáveis nativas (planejado) e controle rígido de tipografia e *scrollbars* customizadas.
