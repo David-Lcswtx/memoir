@@ -9,70 +9,73 @@
 </head>
 <body>
 
-<main class="profile-container">
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
 
-    <div class="top-banner"></div>
+    <main class="profile-container">
 
-    <header class="navbar">
-        <span class="menu-icon" id="openMenu">☰</span>
-        <div class="logo-area-nav">
-            <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
-            <h1>Memoir</h1>
-        </div>
-        <span class="notification">
-            🔔
-            <span class="notification-dot"></span>
-        </span>
-    </header>
+        <div class="top-banner"></div>
 
-    <aside class="sidebar-menu" id="sidebarMenu">
-        <button class="close-menu" id="closeMenu">✕</button>
-        <nav class="menu-links">
-            <a href="home.html" class="menu-item">🏠 Início</a>
-            <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
-            <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
-            <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
-        </nav>
-        <a href="login.html" class="logout-btn">⎋ Sair</a>
-    </aside>
-
-    <section class="profile-card">
-
-        <a href="editar-perfil.html" class="edit-info-link">
-            ✎ Editar Informações
-        </a>
-
-        <div class="profile-image">
-            <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Avatar">
-        </div>
-
-        <h2 class="profile-name">David Lucas</h2>
-
-        <div class="profile-section">
-            <label class="section-label">Bio:</label>
-            <div class="profile-box">
-                Estudante de Ciências da Computação
+        <header class="navbar">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            
+            <div class="logo-area-nav">
+                <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
+                <h1>Memoir</h1>
             </div>
-        </div>
+            
+            <span class="notification">
+                🔔
+                <span class="notification-dot"></span>
+            </span>
+        </header>
 
-        <div class="profile-section">
-            <label class="section-label">Histórico de Mensagens:</label>
-            <div class="profile-box history-box">
-                <p>Mensagem para 28/09/2030</p>
-                <p>Mensagem para 14/11/2027</p>
-                <p>Mensagem aberta em 30/05/2026</p>
+        <aside class="sidebar-menu">
+            <label for="menu-toggle" class="close-menu">✕</label>
+            
+            <nav class="menu-links">
+                <a href="home.html" class="menu-item">🏠 Início</a>
+                <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
+                <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
+                <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
+            </nav>
+            <a href="login.html" class="logout-btn">⎋ Sair</a>
+        </aside>
+
+        <section class="profile-card">
+
+            <a href="editar-perfil.html" class="edit-info-link">
+                ✎ Editar Informações
+            </a>
+
+            <div class="profile-image">
+                <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Avatar">
             </div>
-        </div>
 
-        <a href="login.html" class="logout-account-btn">
-            Sair da Conta
-        </a>
+            <h2 class="profile-name">David Lucas</h2>
 
-    </section>
+            <div class="profile-section">
+                <label class="section-label">Bio:</label>
+                <div class="profile-box">
+                    Estudante de Ciências da Computação
+                </div>
+            </div>
 
-</main>
+            <div class="profile-section">
+                <label class="section-label">Histórico de Mensagens:</label>
+                <div class="profile-box history-box">
+                    <p>Mensagem para 28/09/2030</p>
+                    <p>Mensagem para 14/11/2027</p>
+                    <p>Mensagem aberta em 30/05/2026</p>
+                </div>
+            </div>
 
-<script src="js/script.js"></script>
+            <a href="login.html" class="logout-account-btn">
+                Sair da Conta
+            </a>
+
+        </section>
+
+    </main>
 
 </body>
 </html>

@@ -9,72 +9,69 @@
 </head>
 <body>
 
-<main class="community-container">
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
 
-    <div class="top-banner"></div>
+    <main class="community-container">
 
-    <header class="navbar">
-        <span class="menu-icon" id="openMenu">☰</span>
-        <div class="logo-area-nav">
-            <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
-            <h1>Memoir</h1>
-        </div>
-        <span class="notification">
-            🔔
-            <span class="notification-dot"></span>
-        </span>
-    </header>
+        <div class="top-banner"></div>
 
-    <aside class="sidebar-menu" id="sidebarMenu">
-        <button class="close-menu" id="closeMenu">✕</button>
-        <nav class="menu-links">
-            <a href="home.html" class="menu-item">🏠 Início</a>
-            <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
-            <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
-            <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
-        </nav>
-        <a href="login.html" class="logout-btn">⎋ Sair</a>
-    </aside>
-
-    <section class="community-content">
-
-        <h2 class="community-title">
-            Uma mensagem do dia <br>
-            03 de Maio de 2026
-        </h2>
-
-        <div class="message-day-box">
-            <p>
-                "Querida Vale, VOCÊ JÁ TEM 20 ANOS, PARABÉNS!!! Espero que você aproveite ao máximo essa nova etapa que está começando. Me promete que vai curtir mais cada dia? É sério, preciso que você comece a se cuidar mais, porque eu te amo demais e sei que você merece o que há de mais lindo neste mundo. Quero que você seja sempre curiosa e não se arrependa de nada. Siga o seu caminho do seu jeito e no seu tempo; os seus 20 anos serão o começo de algo grande, uma aventura que te espera. Eu sempre estarei aqui bem perto de você, te cuidando e te apoiando. Te amo, :)"
-            </p>
-
-            <span class="message-author">
-                Enviado por <span class="highlight-name">Juan</span> para <span class="highlight-name">Vale</span>
-            </span>
-        </div>
-
-        <hr class="community-divider">
-
-        <div class="community-footer">
-            <div class="message-actions">
-                <span>❤ Curtir</span>
-                <span>💬 Comentários</span>
+        <header class="navbar">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <div class="logo-area-nav">
+                <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
+                <h1>Memoir</h1>
             </div>
-            <span class="message-date">
-                30 de Junho de 2026
+            <span class="notification">
+                🔔
+                <span class="notification-dot"></span>
             </span>
-        </div>
+        </header>
 
-        <div class="community-buttons">
-            <a href="#" class="previous-btn">Anterior</a>
-            <a href="#" class="next-btn">Próxima</a>
-        </div>
+        <aside class="sidebar-menu">
+            <label for="menu-toggle" class="close-menu">✕</label>
+            <nav class="menu-links">
+                <a href="home.html" class="menu-item">🏠 Início</a>
+                <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
+                <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
+                <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
+            </nav>
+            <a href="login.html" class="logout-btn">⎋ Sair</a>
+        </aside>
 
-    </section>
+        <section class="community-content">
+            <h2 class="community-title">
+                Uma mensagem do dia <br>
+                03 de Maio de 2026
+            </h2>
 
-</main>
+            <div class="message-day-box">
+                <p>
+                    "Querida Vale, VOCÊ JÁ TEM 20 ANOS, PARABÉNS!!! Espero que você aproveite ao máximo essa nova etapa que está começando. Me promete que vai curtir mais cada dia? É sério, preciso que você comece a se cuidar mais, porque eu te amo demais e sei que você merece o que há de mais lindo neste mundo. Quero que você seja sempre curiosa e não se arrependa de nada. Siga o seu caminho do seu jeito e no seu tempo; os seus 20 anos serão o começo de algo grande, uma aventura que te espera. Eu sempre estarei aqui bem perto de você, te cuidando e te apoiando. Te amo, :)"
+                </p>
+                <span class="message-author">
+                    Enviado por <span class="highlight-name">Juan</span> para <span class="highlight-name">Vale</span>
+                </span>
+            </div>
 
-<script src="js/script.js"></script>
+            <hr class="community-divider">
+
+            <div class="community-footer">
+                <div class="message-actions">
+                    <span>❤ Curtir</span>
+                    <span>💬 Comentários</span>
+                </div>
+                <span class="message-date">
+                    30 de Junho de 2026
+                </span>
+            </div>
+
+            <div class="community-buttons">
+                <a href="#" class="previous-btn">Anterior</a>
+                <a href="#" class="next-btn">Próxima</a>
+            </div>
+        </section>
+
+    </main>
 
 </body>
 </html>

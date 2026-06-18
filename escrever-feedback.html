@@ -9,50 +9,53 @@
 </head>
 <body>
 
-<main class="write-feedback-container">
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
 
-    <div class="top-banner"></div>
+    <main class="write-feedback-container">
 
-    <header class="navbar">
-        <span class="menu-icon" id="openMenu">☰</span>
-        <div class="logo-area-nav">
-            <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
-            <h1>Memoir</h1>
-        </div>
-        <span class="notification">
-            🔔
-            <span class="notification-dot"></span>
-        </span>
-    </header>
+        <div class="top-banner"></div>
 
-    <aside class="sidebar-menu" id="sidebarMenu">
-        <button class="close-menu" id="closeMenu">✕</button>
-        <nav class="menu-links">
-            <a href="home.html" class="menu-item">🏠 Início</a>
-            <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
-            <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
-            <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
-        </nav>
-        <a href="login.html" class="logout-btn">⎋ Sair</a>
-    </aside>
-
-    <section class="write-feedback-content">
-
-        <h2 class="write-feedback-title">Dê seu feedback!</h2>
-
-        <form class="feedback-form">
-            <textarea class="feedback-textarea" placeholder="Compartilhe sua experiência..."></textarea>
+        <header class="navbar">
+            <label for="menu-toggle" class="menu-icon">☰</label>
             
-            <a href="feedbacks.html" class="send-feedback-btn">
-                Enviar feedback
-            </a>
-        </form>
+            <div class="logo-area-nav">
+                <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
+                <h1>Memoir</h1>
+            </div>
+            
+            <span class="notification">
+                🔔
+                <span class="notification-dot"></span>
+            </span>
+        </header>
 
-    </section>
+        <aside class="sidebar-menu">
+            <label for="menu-toggle" class="close-menu">✕</label>
+            
+            <nav class="menu-links">
+                <a href="home.html" class="menu-item">🏠 Início</a>
+                <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
+                <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
+                <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
+            </nav>
+            <a href="login.html" class="logout-btn">⎋ Sair</a>
+        </aside>
 
-</main>
+        <section class="write-feedback-content">
 
-<script src="js/script.js"></script>
+            <h2 class="write-feedback-title">Dê seu feedback!</h2>
+
+            <form class="feedback-form">
+                <textarea class="feedback-textarea" placeholder="Compartilhe sua experiência..."></textarea>
+                
+                <a href="feedbacks.html" class="send-feedback-btn">
+                    Enviar feedback
+                </a>
+            </form>
+
+        </section>
+
+    </main>
 
 </body>
 </html>

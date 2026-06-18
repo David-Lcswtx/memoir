@@ -9,69 +9,73 @@
 </head>
 <body>
 
-<main class="feedback-container">
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
 
-    <div class="top-banner"></div>
+    <main class="feedback-container">
 
-    <header class="navbar">
-        <span class="menu-icon" id="openMenu">☰</span>
-        <div class="logo-area-nav">
-            <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
-        </div>
-        <span class="notification">
-            🔔
-            <span class="notification-dot"></span>
-        </span>
-    </header>
+        <div class="top-banner"></div>
 
-    <aside class="sidebar-menu" id="sidebarMenu">
-        <button class="close-menu" id="closeMenu">✕</button>
-        <nav class="menu-links">
-            <a href="home.html" class="menu-item">🏠 Início</a>
-            <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
-            <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
-            <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
-        </nav>
-        <a href="login.html" class="logout-btn">⎋ Sair</a>
-    </aside>
-
-    <section class="feedback-content">
-
-        <h2 class="feedback-title">Feedbacks</h2>
-
-        <div class="feedback-list-wrapper">
-            <div class="feedback-list">
-
-                <div class="feedback-card">
-                    <p>
-                        "Abri hoje a carta que mandei quando estava no 3º semestre da faculdade. Na época, eu estava estressado com provas de algoritmos e cheio de incertezas. Ler o meu 'eu do passado' me lembrando dos meus objetivos reais e ver onde estou agora... não tem preço. O Memoir virou meu maior aliado de evolução."
-                    </p>
-                    <span class="feedback-author">
-                        Lucas Rodrigues, 24 anos
-                    </span>
-                </div>
-
-                <div class="feedback-card">
-                    <p>
-                        "Usei o Memoir para registrar meus sentimentos exatamente na noite anterior a uma grande mudança de cidade. Guardei meus medos, expectativas e uma foto do meu quarto antigo anexada. Receber esse e-mail anos depois, na minha nova casa, foi uma das experiências mais acolhedoras e emocionantes que já tive."
-                    </p>
-                    <span class="feedback-author">
-                        Mariana Souza, 28 anos
-                    </span>
-                </div>
-
+        <header class="navbar">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            
+            <div class="logo-area-nav">
+                <img src="img/logo.jpg" alt="Logo Memoir" class="nav-logo">
+                <h1>Memoir</h1>
             </div>
-        </div>
+            
+            <span class="notification">
+                🔔
+                <span class="notification-dot"></span>
+            </span>
+        </header>
 
-        <a href="escrever-feedback.html" class="write-feedback-btn">
-            Escrever um feedback
-        </a>
+        <aside class="sidebar-menu">
+            <label for="menu-toggle" class="close-menu">✕</label>
+            
+            <nav class="menu-links">
+                <a href="home.html" class="menu-item">🏠 Início</a>
+                <a href="perfil.html" class="menu-item">👤 Meu Perfil</a>
+                <a href="comunidade.html" class="menu-item">👥 Comunidade</a>
+                <a href="feedbacks.html" class="menu-item">💬 Feedbacks</a>
+            </nav>
+            <a href="login.html" class="logout-btn">⎋ Sair</a>
+        </aside>
 
-    </section>
+        <section class="feedback-content">
 
-</main>
+            <h2 class="feedback-title">Feedbacks</h2>
 
-<script src="js/script.js"></script>
+            <div class="feedback-list-wrapper">
+                <div class="feedback-list">
+
+                    <div class="feedback-card">
+                        <p>
+                            "Abri hoje a carta que mandei quando estava no 3º semestre da faculdade. Na época, eu estava estressado com provas de algoritmos e cheio de incertezas. Ler o meu 'eu do passado' me lembrando dos meus objetivos reais e ver onde estou agora... não tem preço. O Memoir virou meu maior aliado de evolução."
+                        </p>
+                        <span class="feedback-author">
+                            Lucas Rodrigues, 24 anos
+                        </span>
+                    </div>
+
+                    <div class="feedback-card">
+                        <p>
+                            "Usei o Memoir para registrar meus sentimentos exatamente na noite anterior a uma grande mudança de cidade. Guardei meus medos, expectativas e uma foto do meu quarto antigo anexada. Receber esse e-mail anos depois, na minha nova casa, foi uma das experiências mais acolhedoras e emocionantes que já tive."
+                        </p>
+                        <span class="feedback-author">
+                            Mariana Souza, 28 anos
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+            <a href="escrever-feedback.html" class="write-feedback-btn">
+                Escrever um feedback
+            </a>
+
+        </section>
+
+    </main>
 
 </body>
 </html>

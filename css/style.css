@@ -14,7 +14,6 @@ a {
     color: inherit;
 }
 
-/* CONTAINERS GERAIS */
 .login-container,
 .signup-container,
 .home-container,
@@ -39,10 +38,6 @@ a {
     position: relative;
     overflow-x: hidden;
 }
-
-/* =========================================
-   TELAS DE LOGIN E CADASTRO
-========================================= */
 
 .login-container,
 .signup-container {
@@ -84,7 +79,6 @@ a {
     font-weight: bold;
 }
 
-/* FORMULÁRIOS E INPUTS */
 .login-form,
 .signup-form {
     display: flex;
@@ -137,7 +131,6 @@ a {
     cursor: pointer;
 }
 
-/* LINKS */
 .forgot-password,
 .signup-link {
     font-size: 10px;
@@ -155,7 +148,6 @@ a {
     margin-top: 14px;
 }
 
-/* TERMOS */
 .terms-area {
     display: flex;
     align-items: center;
@@ -177,7 +169,6 @@ a {
     cursor: pointer;
 }
 
-/* BOTÕES GERAIS */
 .btn-primary,
 .btn-social,
 .send-btn,
@@ -245,11 +236,6 @@ a {
     object-fit: contain;
 }
 
-/* =========================================
-   TELA INICIAL (HOME)
-========================================= */
-
-/* TOPO NAVBAR */
 .top-banner {
     height: 34px;
     background: #1F487E;
@@ -296,7 +282,6 @@ a {
     padding: 18px;
 }
 
-/* CONTEÚDO E TÍTULOS */
 .title, .plans-title {
     text-align: center;
     color: #547CB1;
@@ -316,7 +301,6 @@ a {
     margin-bottom: 18px;
 }
 
-/* SELECTS DA ROW */
 .options-row {
     display: flex;
     align-items: center;
@@ -350,7 +334,6 @@ a {
     cursor: pointer;
 }
 
-/* CAIXA DE MENSAGEM */
 .message-box {
     background: #BBD0ED;
     border-radius: 8px;
@@ -382,7 +365,7 @@ a {
     color: #1F487E;
     font-size: 12px;
     font-weight: bold;
-    font-family: Arial, Helvetica, sans-serif; /* FONTE CORRIGIDA */
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .message-box textarea::placeholder {
@@ -400,7 +383,6 @@ a {
     color: #1F487E;
 }
 
-/* EMAIL DESTINO */
 .email-label {
     display: block;
     margin-bottom: 6px;
@@ -422,7 +404,6 @@ a {
     font-weight: bold;
 }
 
-/* PLANOS */
 .plans-container {
     display: flex;
     gap: 10px;
@@ -430,7 +411,7 @@ a {
 }
 
 .plan-card {
-    background: #1F487E; /* AZUL ESCURO CORRIGIDO */
+    background: #1F487E;
     color: white;
     padding: 20px 10px 15px 10px;
     border-radius: 12px;
@@ -470,7 +451,6 @@ a {
     color: #00FF66;
 }
 
-/* CARD PREMIUM (RECOMENDADO) */
 .plan-card.premium {
     border: 2px solid #547CB1;
     padding-top: 20px;
@@ -493,28 +473,28 @@ a {
     justify-content: center;
 }
 
-/* =========================================
-   MENU HAMBURGUER (SIDEBAR)
-========================================= */
+.menu-checkbox {
+    display: none;
+}
+
 .sidebar-menu {
     position: absolute;
     top: 0;
-    left: -250px;
+    left: -250px; 
     width: 230px;
     height: 100%;
     background: #1F487E;
     padding: 20px;
-    transition: 0.3s;
+    transition: left 0.3s ease;
     z-index: 1000;
 }
 
-.sidebar-menu.active {
+#menu-toggle:checked ~ main .sidebar-menu {
     left: 0;
 }
 
 .close-menu {
-    background: none;
-    border: none;
+    display: inline-block;
     color: white;
     font-size: 24px;
     margin-bottom: 30px;
@@ -544,11 +524,6 @@ a {
     text-align: center;
 }
 
-/* =========================================
-   PERFIL
-========================================= */
-
-/* Notificação com pontinho vermelho */
 .notification {
     position: relative;
 }
@@ -561,11 +536,11 @@ a {
     height: 8px;
     background-color: #ff4d4d;
     border-radius: 50%;
-    border: 1px solid #2A5389; /* Borda da cor do menu para dar destaque */
+    border: 1px solid #2A5389;
 }
 
 .profile-card {
-    background: #396399; /* Azul escuro do Figma */
+    background: #396399;
     margin: 16px;
     border-radius: 12px;
     padding: 20px 16px;
@@ -587,7 +562,7 @@ a {
     width: 100px;
     height: 100px;
     border-radius: 50%;
-    background: #B5B8C0; /* Cor de fundo cinza */
+    background: #B5B8C0;
     margin: 0 auto 15px auto;
     display: flex;
     align-items: center;
@@ -599,7 +574,7 @@ a {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.5; /* Deixa o ícone suave como no Figma */
+    opacity: 0.5;
 }
 
 .profile-name {
@@ -645,7 +620,7 @@ a {
     width: 120px;
     height: 26px;
     margin: 25px auto 0 auto;
-    background: #FF4D4D; /* Vermelho */
+    background: #FF4D4D;
     color: white;
     border: none;
     border-radius: 6px;
@@ -654,12 +629,8 @@ a {
     text-decoration: none;
 }
 
-/* =========================================
-   EDITAR PERFIL
-========================================= */
-
 .edit-profile-card {
-    background: #396399; /* Azul escuro */
+    background: #396399;
     margin: 16px;
     border-radius: 12px;
     padding: 20px 16px;
@@ -706,7 +677,6 @@ a {
     gap: 12px;
 }
 
-/* Campos em linha (Nome, Email, Contato) */
 .form-row {
     display: flex;
     align-items: center;
@@ -716,12 +686,12 @@ a {
 .form-row label {
     font-size: 10px;
     font-weight: normal;
-    width: 45px; /* Trava a largura para alinhar perfeitamente os inputs */
+    width: 45px;
     color: white;
 }
 
 .form-row input {
-    flex: 1; /* Ocupa o restante do espaço da linha */
+    flex: 1;
     height: 24px;
     border: none;
     border-radius: 12px;
@@ -733,7 +703,6 @@ a {
     outline: none;
 }
 
-/* Campo em coluna (Bio) */
 .form-column {
     display: flex;
     flex-direction: column;
@@ -762,12 +731,11 @@ a {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Botão Verde */
 .save-changes-btn {
     width: 140px;
     height: 30px;
     margin: 25px auto 0 auto;
-    background: #34C759; /* Verde padrão iOS igual ao design */
+    background: #34C759;
     color: white;
     border-radius: 6px;
     display: flex;
@@ -778,12 +746,8 @@ a {
     text-decoration: none;
 }
 
-/* =========================================
-   COMUNIDADE
-========================================= */
-
 .community-container {
-    background: #ffffff; /* Fundo totalmente branco para esta tela */
+    background: #ffffff;
 }
 
 .community-content {
@@ -803,11 +767,11 @@ a {
 }
 
 .message-day-box {
-    flex-grow: 1; /* Faz a caixa empurrar o rodapé para baixo */
+    flex-grow: 1;
 }
 
 .message-day-box p {
-    font-family: "Times New Roman", Times, serif; /* Fonte serifada idêntica ao design */
+    font-family: "Times New Roman", Times, serif;
     color: #000000;
     font-size: 11px;
     line-height: 1.5;
@@ -819,11 +783,11 @@ a {
     display: block;
     color: #000000;
     font-size: 10px;
-    font-family: Arial, Helvetica, sans-serif; /* Retorna para a fonte padrão */
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .highlight-name {
-    color: #396399; /* Azul de destaque nos nomes */
+    color: #396399;
     font-weight: bold;
 }
 
@@ -864,7 +828,7 @@ a {
 .next-btn {
     flex: 1;
     height: 32px;
-    background: #547CB1; /* Tom de azul ligeiramente mais claro */
+    background: #547CB1;
     color: white;
     border-radius: 6px;
     display: flex;
@@ -874,10 +838,6 @@ a {
     font-weight: bold;
     text-decoration: none;
 }
-
-/* =========================================
-   FEEDBACKS
-========================================= */
 
 .feedback-content {
     padding: 15px 20px 25px 20px;
@@ -894,14 +854,13 @@ a {
     margin-bottom: 15px;
 }
 
-/* Caixa azul escura que abriga os cards e possui rolagem */
 .feedback-list-wrapper {
-    background: #396399; /* Azul escuro do Figma */
+    background: #396399;
     border-radius: 12px;
-    padding: 15px 10px 15px 15px; /* Menos padding na direita para a scrollbar */
-    flex-grow: 1; /* Ocupa o espaço restante da tela */
+    padding: 15px 10px 15px 15px;
+    flex-grow: 1;
     margin-bottom: 15px;
-    overflow: hidden; /* Mantém a borda arredondada limpa */
+    overflow: hidden;
 }
 
 .feedback-list {
@@ -910,10 +869,9 @@ a {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    padding-right: 5px; /* Espaço entre o card e a scrollbar */
+    padding-right: 5px;
 }
 
-/* Scrollbar customizada imitando o design do Figma */
 .feedback-list::-webkit-scrollbar {
     width: 4px;
 }
@@ -923,7 +881,7 @@ a {
 }
 
 .feedback-list::-webkit-scrollbar-thumb {
-    background: #1F487E; /* Azul mais escuro para o polegar */
+    background: #1F487E;
     border-radius: 10px;
 }
 
@@ -953,7 +911,7 @@ a {
 .write-feedback-btn {
     width: 100%;
     height: 34px;
-    background: #547CB1; /* Azul intermediário igual ao botão 'Anterior/Próximo' */
+    background: #547CB1;
     color: white;
     border-radius: 6px;
     display: flex;
@@ -965,17 +923,13 @@ a {
     flex-shrink: 0;
 }
 
-/* =========================================
-   ESCREVER FEEDBACK
-========================================= */
-
 .write-feedback-container {
-    background: #ffffff; /* Fundo branco limpo */
+    background: #ffffff;
 }
 
 .write-feedback-content {
     padding: 25px 20px;
-    height: calc(100% - 76px); /* Altura total menos o cabeçalho */
+    height: calc(100% - 76px);
     display: flex;
     flex-direction: column;
 }
@@ -991,12 +945,12 @@ a {
 .feedback-form {
     display: flex;
     flex-direction: column;
-    flex-grow: 1; /* Faz o formulário ocupar o resto da tela */
+    flex-grow: 1;
     gap: 20px;
 }
 
 .feedback-textarea {
-    flex-grow: 1; /* Estica a caixa de texto verticalmente */
+    flex-grow: 1;
     width: 100%;
     background: #BBD0ED;
     border: none;
@@ -1009,7 +963,6 @@ a {
     resize: none;
 }
 
-/* Fonte serifada específica para o placeholder, igual ao Figma */
 .feedback-textarea::placeholder {
     color: #000000;
     font-family: "Times New Roman", Times, serif;
